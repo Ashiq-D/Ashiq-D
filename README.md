@@ -40,9 +40,10 @@ ashiq@:~$ _
 | :-- | :-- |
 | **[CraveRush](https://github.com/Ashiq-D/summer-25-26-food_delivery-management-system)** | 🍔 Food delivery system with 4 roles (Admin, Customer, Restaurant, Deliveryman) in PHP & MySQL |
 | **[Mango Leaf Disease Detection](https://github.com/Ashiq-D/CVPR-CNN-MangoLeafBD)** | 🥭 CNN model that classifies mango leaf diseases (MangoLeafBD dataset) |
-| **[Inventory Management System](https://github.com/Ashiq-D/Inventory-Management-System)** | 📦 Desktop inventory application built with C# & .NET |
-| **[Hospital Management System](https://github.com/Ashiq-D/Hospital-management-system)** | 🏥 Team project planned with an Agile / Trello workflow |
+| **[Techmak Websites](https://github.com/Ashiq-D/Techmak)** | 🏢 Corporate websites for Techmak Technology Ltd. & Techmak Alliance (Next.js, React, Three.js) |
+| **[H.care](https://github.com/Ashiq-D/JavaProject)** | 🏥 Hospital appointment system with patient, doctor & admin roles (Java Swing) |
 | **[Portfolio](https://github.com/Ashiq-D/prtfolio)** | 🌐 My personal portfolio website |
+| **Clinic Management System** | 🩺 Commercial clinic management system built as a team collaborator, sold to a client (private) |
 | **Government projects** | 🏛️ Real-world government software, source code confidential |
 
 ### 🛠️ Stack
