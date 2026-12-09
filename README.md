@@ -83,4 +83,14 @@ ashiq@:~$ _
   <img alt="profile views" src="https://komarev.com/ghpvc/?username=Ashiq-D&style=flat-square&color=22D3EE&label=profile+views" />
 </p>
 
+### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashiq-D/Ashiq-D/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ashiq-D/Ashiq-D/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/Ashiq-D/Ashiq-D/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
 <p align="center"><sub>🔐 secure by design · built in Dhaka</sub></p>
