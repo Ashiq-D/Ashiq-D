@@ -1,99 +1,80 @@
-<!-- ===== ANIMATED HEADER ===== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b1f,100:00ff41&height=220&section=header&text=Md.%20Ashiq%20Bin%20Hamid&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Networking%20%7C%20Cybersecurity%20%7C%20Full-Stack%20Developer&descAlignY=56&descSize=18"/>
-</p>
-
-<!-- ===== TYPING ANIMATION ===== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%24+whoami;CSE+Student+%40+AIUB+%F0%9F%8E%93;Networking+%26+Cybersecurity+Enthusiast+%F0%9F%94%90;Full-Stack+Web+Developer+%F0%9F%92%BB;Worked+on+Government+Projects+%F0%9F%8F%9B%EF%B8%8F;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+<h1 align="center">
+  <a href="https://github.com/Ashiq-D">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=22D3EE&center=true&vCenter=true&width=700&height=45&lines=Md.+Ashiq+Bin+Hamid;Networking+%26+Cybersecurity;Full-stack+developer;Open+to+internships+%F0%9F%94%90" alt="Md. Ashiq Bin Hamid" />
+  </a>
+</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ashiq-D&label=Profile%20Views&color=00ff41&style=for-the-badge" />
-  <a href="https://linkedin.com/in/ashiq-bin-hamid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/ashiq23"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="mailto:ashiqbinhamid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <em>CSE&nbsp;@&nbsp;AIUB&nbsp;·&nbsp;Networking&nbsp;·&nbsp;Cybersecurity&nbsp;·&nbsp;Building&nbsp;systems&nbsp;that&nbsp;stay&nbsp;secure</em>
+</p>
+
+<p align="center">
+  <img src="cyber-node.gif" width="448" alt="pixel-art server rack protected by a security shield" />
+</p>
+<p align="center">
+  <sub>🛡️ my little network: always online, always protected</sub>
 </p>
 
 ---
 
-## 🖥️ About Me
+### 🧠 About
 
-```bash
-ashiq@aiub:~$ cat about_me.txt
-
-  Name       : Md. Ashiq Bin Hamid
-  University : American International University-Bangladesh (AIUB)
-  Degree     : B.Sc. in Computer Science & Engineering (Final Year)
-  Focus      : Networking 🌐 | Cybersecurity 🔐 | Full-Stack Development 💻
-  Experience : Real-world Government Software Projects 🏛️
-  Status     : 🟢 Open to Internship Opportunities
-  Location   : Dhaka, Bangladesh 🇧🇩
-
-ashiq@aiub:~$ _
+```yaml
+name:       Md. Ashiq Bin Hamid
+education:  B.Sc. in CSE @ American International University-Bangladesh (AIUB)
+focus:      Networking · Cybersecurity · Full-stack development
+experience: Real-world government software projects
+currently:  Looking for internship opportunities
+location:   Dhaka, Bangladesh
 ```
 
----
+### 🚀 Featured work
 
-## 🚀 Featured Projects
+| Project | What it is |
+| :-- | :-- |
+| **[CraveRush](https://github.com/Ashiq-D/summer-25-26-food_delivery-management-system)** | 🍔 Food delivery system with 4 roles (Admin, Customer, Restaurant, Deliveryman) in PHP & MySQL |
+| **[Mango Leaf Disease Detection](https://github.com/Ashiq-D/CVPR-CNN-MangoLeafBD)** | 🥭 CNN model that classifies mango leaf diseases (MangoLeafBD dataset) |
+| **[Inventory Management System](https://github.com/Ashiq-D/Inventory-Management-System)** | 📦 Desktop inventory application built with C# & .NET |
+| **[Hospital Management System](https://github.com/Ashiq-D/Hospital-management-system)** | 🏥 Team project planned with an Agile / Trello workflow |
+| **[Portfolio](https://github.com/Ashiq-D/prtfolio)** | 🌐 My personal portfolio website |
+| **Government projects** | 🏛️ Real-world government software, source code confidential |
 
-| Project | Description | Tech |
-|---|---|---|
-| 🏥 [Clinic Management System](https://github.com/Ashiq-D/[clinic-repo-name]) | Manages patients, doctors, appointments & billing with role-based access | [PHP, MySQL] |
-| 🍔 [CraveRush](https://github.com/Ashiq-D/summer-25-26-food_delivery-management-system) | Food delivery management system | PHP, MySQL |
-| 🏛️ [Government Project (Confidential)](https://github.com/Ashiq-D/govt-project-case-study) | Case study of a government project I worked on | [Tech] |
-| ⚔️ [Codeforces Solutions](https://github.com/Ashiq-D/codeforce) | Competitive programming solutions | C++ |
+### 🛠️ Stack
 
----
-
-## 🛠️ Tech Arsenal
-
-<p align="center"><b>💻 Programming & Web</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,java,python,php,js,ts,html,css,mysql&perline=10" />
+<p>
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img alt="Cisco" src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-<p align="center"><b>🔐 Networking, Security & Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,kali,bash,git,github,vscode&perline=10" />
-</p>
-
----
-
-## 📊 GitHub Analytics
+### 📊 By the numbers
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ashiq-D&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashiq-D&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41" height="170"/>
+  <img alt="GitHub streak & contributions" src="https://streak-stats.demolab.com/?user=Ashiq-D&theme=transparent&hide_border=true&background=00000000&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=808080&dates=808080&currStreakNum=808080&sideNums=808080&stroke=808080" />
+</p>
+<p align="center">
+  <img alt="Followers" src="https://img.shields.io/github/followers/Ashiq-D?style=for-the-badge&logo=github&label=Followers&color=22D3EE&labelColor=161b22" />
+</p>
+
+### 🤝 Connect
+
+<p>
+  <a href="https://linkedin.com/in/ashiq-bin-hamid"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ashiq--bin--hamid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/ashiq23"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-ashiq23-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="mailto:ashiqbinhamid@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ashiqbinhamid-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ashiq-D&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" />
+  <img alt="profile views" src="https://komarev.com/ghpvc/?username=Ashiq-D&style=flat-square&color=22D3EE&label=profile+views" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ashiq-D&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&area_color=00ff41&hide_border=true" width="100%"/>
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashiq-D/Ashiq-D/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ashiq-D/Ashiq-D/output/github-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Ashiq-D/Ashiq-D/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Turning+ideas+into+real-world+systems...;...and+making+them+secure+%F0%9F%94%90" />
-</p>
-
-<!-- ===== ANIMATED FOOTER ===== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003b1f,100:0d1117&height=120&section=footer"/>
-</p>
+<p align="center"><sub>🔐 secure by design · built in Dhaka</sub></p>
