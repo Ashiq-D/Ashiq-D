@@ -1,33 +1,37 @@
-# Hi, I'm Md. Ashiq Bin Hamid 👋
+<!-- ===== ANIMATED HEADER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b1f,100:00ff41&height=220&section=header&text=Md.%20Ashiq%20Bin%20Hamid&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Networking%20%7C%20Cybersecurity%20%7C%20Full-Stack%20Developer&descAlignY=56&descSize=18"/>
+</p>
 
-🎓 Final-year **Computer Science & Engineering** student at **American International University-Bangladesh (AIUB)**
-🔐 Focusing on **Networking & Cybersecurity**, with hands-on experience in **full-stack web development**
-🏛️ Worked on **real-world government software projects**
-💼 Currently **looking for internship opportunities** in Networking, Cybersecurity, or Software Development
+<!-- ===== TYPING ANIMATION ===== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=%24+whoami;CSE+Student+%40+AIUB+%F0%9F%8E%93;Networking+%26+Cybersecurity+Enthusiast+%F0%9F%94%90;Full-Stack+Web+Developer+%F0%9F%92%BB;Worked+on+Government+Projects+%F0%9F%8F%9B%EF%B8%8F;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Ashiq-D&label=Profile%20Views&color=00ff41&style=for-the-badge" />
+  <a href="https://linkedin.com/in/ashiq-bin-hamid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://leetcode.com/ashiq23"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="mailto:ashiqbinhamid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
 ---
 
-## 🛠️ Skills
+## 🖥️ About Me
 
-**Networking & Security**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+```bash
+ashiq@aiub:~$ cat about_me.txt
 
-**Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+  Name       : Md. Ashiq Bin Hamid
+  University : American International University-Bangladesh (AIUB)
+  Degree     : B.Sc. in Computer Science & Engineering (Final Year)
+  Focus      : Networking 🌐 | Cybersecurity 🔐 | Full-Stack Development 💻
+  Experience : Real-world Government Software Projects 🏛️
+  Status     : 🟢 Open to Internship Opportunities
+  Location   : Dhaka, Bangladesh 🇧🇩
 
-**Web & Database**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+ashiq@aiub:~$ _
+```
 
 ---
 
@@ -35,24 +39,4 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 🏥 [Clinic Management System](https://github.com/Ashiq-D/[clinic-repo-name]) | Web system for managing patients, doctors, appointments and billing, with role-based access | [PHP, MySQL, ...] |
-| 🍔 [CraveRush](https://github.com/Ashiq-D/summer-25-26-food_delivery-management-system) | Food delivery management system with ordering, restaurant and delivery management | PHP, MySQL |
-| 🏛️ [Government Project (Confidential)](https://github.com/Ashiq-D/govt-project-case-study) | Case study of a government software project I worked on (source code confidential) | [Tech] |
-| ⚔️ [Codeforces Solutions](https://github.com/Ashiq-D/codeforce) | My competitive programming solutions | C++ |
-
----
-
-## 📊 GitHub Stats
-
-![Ashiq's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ashiq-D&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashiq-D&layout=compact&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashiq-bin-hamid)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/ashiq23)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashiqbinhamid@gmail.com)
-
-⚡ *I enjoy turning ideas into real, working systems and making them secure.*
+| 🏥 [Clinic Management System](https://github.com/Ashiq-D/[clinic-repo-name]) | Manages patients, doctors, appointments &
