@@ -19,14 +19,20 @@
 
 ### 🧠 About
 
-```yaml
+```bash
+ashiq@:~$ cat about_me.txt
+
 name:       Md. Ashiq Bin Hamid
 education:  B.Sc. in CSE @ American International University-Bangladesh (AIUB)
 focus:      Networking · Cybersecurity · Full-stack development
 experience: Real-world government software projects
-currently:  Looking for internship opportunities
+currently:  Looking for JOB opportunities
 location:   Dhaka, Bangladesh
+
+ashiq@:~$ _
 ```
+
+---
 
 ### 🚀 Featured work
 
