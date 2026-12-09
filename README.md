@@ -75,7 +75,7 @@ ashiq@:~$ _
 ### 🤝 Connect
 
 <p>
-  <a href="https://linkedin.com/in/ashiq-bin-hamid"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ashiq--bin--hamid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ashiqbinhamid/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ashiqbinhamid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://leetcode.com/ashiq23"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-ashiq23-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="mailto:ashiqbinhamid@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ashiqbinhamid-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
